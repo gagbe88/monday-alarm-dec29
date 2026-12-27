@@ -4,7 +4,7 @@ from pathlib import Path
 
 LINE = (
     "My alarm, my keys and my patience have all gone missing, so I'm starting "
-    "Monday in the order they left: silently, on foot, and furious."
+    "Monday the way they left me: silently, on foot, and furious."
 )
 
 
@@ -13,7 +13,7 @@ def main() -> None:
     try:
         out = Path("/output")
         out.mkdir(parents=True, exist_ok=True)
-        (out / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
+        (out / "entry.txt").write_text(LINE + "\n", encoding="utf-8", newline="\n")
     except OSError:
         pass
 
